@@ -1,0 +1,347 @@
+
+/* =================================
+   G. ANANYA REDDY | PERSONAL PORTFOLIO
+================================= */
+
+/* Basic Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 80px;
+}
+
+body {
+    font-family: Georgia, serif;
+    background-color: #F5F1E8;
+    color: #252A32;
+    line-height: 1.8;
+}
+
+/* Header */
+header {
+    background-color: #17212B;
+    color: #F5F1E8;
+    padding: 100px 12%;
+    min-height: 480px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+header p:first-child {
+    color: #D6A96C;
+    letter-spacing: 4px;
+    font-size: 13px;
+    font-weight: bold;
+    margin-bottom: 25px;
+}
+
+header h1 {
+    font-size: clamp(38px, 6vw, 68px);
+    line-height: 1.15;
+    max-width: 850px;
+    margin-bottom: 25px;
+}
+
+header p {
+    max-width: 650px;
+    margin-bottom: 15px;
+    color: #D5DCE3;
+    font-size: 17px;
+}
+
+/* Navigation */
+nav {
+    background-color: #F5F1E8;
+    padding: 20px 12%;
+    display: flex;
+    justify-content: flex-end;
+    gap: 35px;
+    flex-wrap: wrap;
+    border-bottom: 1px solid #D8D0C2;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+nav a {
+    text-decoration: none;
+    color: #252A32;
+    font-size: 14px;
+    font-weight: bold;
+    transition: color 0.3s ease;
+}
+
+nav a:hover {
+    color: #B47737;
+}
+
+/* Common Sections */
+section {
+    padding: 85px 12%;
+    border-bottom: 1px solid #DED7CA;
+}
+
+section > p:first-child {
+    color: #A36C35;
+    font-size: 12px;
+    letter-spacing: 3px;
+    font-weight: bold;
+    margin-bottom: 18px;
+}
+
+section h2 {
+    font-size: 38px;
+    margin-bottom: 30px;
+    line-height: 1.3;
+}
+
+section h3 {
+    font-size: 23px;
+    margin-bottom: 12px;
+}
+
+section h4 {
+    font-size: 17px;
+    color: #A36C35;
+    margin-top: 20px;
+    margin-bottom: 8px;
+}
+
+section p {
+    max-width: 850px;
+    margin-bottom: 18px;
+}
+
+/* About Section - Profile Picture */
+#about img {
+    width: 180px;
+    height: 240px;
+    object-fit: contain;
+    object-position: center;
+    border-radius: 12px;
+    border: 3px solid #D6A96C;
+    background-color: #E8E0D2;
+    display: block;
+    margin-bottom: 25px;
+}
+
+/* Skills Section */
+.skills-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    margin-top: 30px;
+}
+
+.skill-group {
+    border-right: 1px solid #D8C8AF;
+    padding-right: 20px;
+}
+
+.skill-group:last-child {
+    border-right: none;
+}
+
+#skills ul {
+    padding-left: 20px;
+    margin: 15px 0;
+}
+
+#skills li {
+    margin-bottom: 7px;
+}
+
+/* Projects Section */
+.projects-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+    margin-top: 30px;
+}
+
+#projects article {
+    background-color: #FBF9F4;
+    border: 1px solid #DED7CA;
+    border-top: 4px solid #C18A4A;
+    padding: 22px;
+    border-radius: 8px;
+    box-shadow: 0 8px 25px rgba(37, 42, 50, 0.06);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+#projects article:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 30px rgba(37, 42, 50, 0.12);
+}
+
+/* Project Labels */
+#projects article .project-label {
+    color: #A36C35;
+    font-size: 11px;
+    letter-spacing: 1.5px;
+    font-weight: bold;
+}
+
+/* Project Images - Complete Image Visible */
+#projects article img {
+    width: 100%;
+    height: 210px;
+    object-fit: contain;
+    object-position: center;
+    display: block;
+    margin: 20px 0;
+    border-radius: 6px;
+    background-color: #F5F1E8;
+}
+
+/* Project Text */
+#projects article h3 {
+    margin-bottom: 5px;
+}
+
+#projects article h4 {
+    margin-top: 5px;
+}
+
+#projects article p {
+    font-size: 14px;
+}
+
+/* Contact Section */
+#contact {
+    background-color: #EAE4D8;
+}
+
+form {
+    max-width: 600px;
+    margin-top: 30px;
+}
+
+form label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+form input,
+form textarea {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #C9C0B2;
+    background-color: #FBF9F4;
+    font-family: inherit;
+    font-size: 15px;
+    border-radius: 5px;
+    margin-bottom: 18px;
+}
+
+form input:focus,
+form textarea:focus {
+    outline: 2px solid #D6A96C;
+    border-color: #A36C35;
+}
+
+form button {
+    background-color: #17212B;
+    color: white;
+    padding: 13px 28px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-family: inherit;
+    font-size: 15px;
+    transition: background-color 0.3s ease;
+}
+
+form button:hover {
+    background-color: #A36C35;
+}
+
+/* Footer */
+footer {
+    background-color: #17212B;
+    color: #F5F1E8;
+    padding: 40px 12%;
+    text-align: center;
+}
+
+footer p:first-child {
+    color: #D6A96C;
+    letter-spacing: 3px;
+    font-size: 12px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+/* Tablet Responsive Design */
+@media (max-width: 850px) {
+
+    .projects-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .skills-container {
+        grid-template-columns: 1fr;
+    }
+
+    .skill-group {
+        border-right: none;
+        border-bottom: 1px solid #D8C8AF;
+        padding-bottom: 15px;
+    }
+}
+
+/* Mobile Responsive Design */
+@media (max-width: 600px) {
+
+    header {
+        padding: 65px 7%;
+        min-height: 400px;
+    }
+
+    header h1 {
+        font-size: 38px;
+    }
+
+    section {
+        padding: 55px 7%;
+    }
+
+    nav {
+        padding: 15px 7%;
+        justify-content: center;
+        gap: 18px;
+    }
+
+    section h2 {
+        font-size: 30px;
+    }
+
+    .projects-container {
+        grid-template-columns: 1fr;
+    }
+
+    #projects article {
+        padding: 22px;
+    }
+
+    #projects article img {
+        height: 180px;
+        object-fit: contain;
+    }
+
+    #about img {
+        width: 160px;
+        height: 220px;
+    }
+
+    footer {
+        padding: 35px 7%;
+    }
+}
